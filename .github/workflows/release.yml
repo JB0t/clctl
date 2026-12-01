@@ -66,7 +66,7 @@ jobs:
           git tag -a "v${VERSION}" -m "v${VERSION}"
           git push origin "refs/tags/v${VERSION}"
 
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         if: steps.version.outputs.version != ''
         with:
           go-version-file: go.mod
